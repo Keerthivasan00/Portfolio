@@ -11,7 +11,8 @@ export const profile = {
 
 export const roles = [
   'Full Stack Developer',
-  'Team Lead @ Hexaweb',
+  'Junior Developer @ Sparkout Tech',
+  'Leading Hexaweb, my freelance team',
   'DevOps Explorer',
   'Logical Thinker',
 ];
