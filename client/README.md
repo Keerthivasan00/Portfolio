@@ -5,7 +5,7 @@ React 19 + Vite + framer-motion.
 ```bash
 npm install
 npm start      # dev server on :3000
-npm run build  # output in build/
+npm run build  # output in dist/
 npm run preview
 ```
 
