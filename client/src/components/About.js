@@ -14,7 +14,7 @@ export default function About() {
       <SectionLabel index="01">About</SectionLabel>
       <div className="about__grid">
         <Reveal className="about__photo" y={60}>
-          <div className="frame" data-cursor="Hi 👋">
+          <div className="frame">
             <motion.img src={photo} alt="Keerthivasan K" style={{ y: imgY, scale: 1.2 }} />
             <span className="frame__corner frame__corner--tl" /><span className="frame__corner frame__corner--br" />
           </div>

@@ -91,6 +91,7 @@ export default function Hero({ ready }) {
         </h1>
 
         <div className="hero__row">
+          <div className="hero__left">
           <motion.p className="hero__lead" initial={{ opacity: 0, y: 20 }} animate={ready ? { opacity: 1, y: 0 } : {}} transition={{ delay: 0.8, duration: 1, ease }}>
             <RoleSwap />
             {profile.tagline}
@@ -99,10 +100,10 @@ export default function Hero({ ready }) {
             <Magnetic><a className="btn" href="#projects" onClick={(e) => { e.preventDefault(); document.getElementById('projects').scrollIntoView({ behavior: 'smooth' }); }}>View work</a></Magnetic>
             <Magnetic><a className="btn btn--ghost" href="#contact" onClick={(e) => { e.preventDefault(); document.getElementById('contact').scrollIntoView({ behavior: 'smooth' }); }}>Let's talk</a></Magnetic>
           </motion.div>
+          </div>
+          <Terminal start={ready} />
         </div>
       </motion.div>
-
-      <Terminal start={ready} />
 
       <motion.div className="hero__scroll mono" initial={{ opacity: 0 }} animate={ready ? { opacity: 1 } : {}} transition={{ delay: 1.6 }}>
         <span>Scroll</span><i />
