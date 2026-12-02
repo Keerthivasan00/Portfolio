@@ -149,7 +149,7 @@ main, .footer, .nav { position: relative; z-index: 2; }
 /* hero title */
 .hero__title { font: 500 clamp(2.4rem, min(8.4vw, 15vh), 8.5rem)/1.02 var(--display); letter-spacing: -0.045em; }
 .hero__mask { display: block; overflow: hidden; padding: 0.04em 0.05em 0.1em; margin: -0.04em -0.05em -0.1em; }
-.hero__row { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 40px; margin-top: 44px; }
+.hero__row { display: grid; grid-template-columns: 1fr auto; align-items: start; gap: 40px; margin-top: 28px; }
 .hero__left { display: flex; flex-direction: column; gap: 30px; }
 .hero__lead { max-width: 480px; font-size: clamp(1.05rem, 1.5vw, 1.35rem); color: var(--fg-dim); line-height: 1.5; }
 .hero__role { display: block; margin-top: 6px; }
