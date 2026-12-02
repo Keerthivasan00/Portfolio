@@ -5,7 +5,6 @@ export const profile = {
   email: 'keerthivasan6380502@gmail.com',
   github: 'https://github.com/Keerthivasan00',
   linkedin: 'https://linkedin.com/in/keerthivasan.k',
-  cv: '/keerthivasan_cv.pdf',
   hexaweb: 'https://hexawebtechnologies.in',
 };
 

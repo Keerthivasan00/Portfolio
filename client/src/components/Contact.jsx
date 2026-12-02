@@ -30,7 +30,6 @@ export default function Contact() {
             <Magnetic><a className="btn btn--ghost btn--sm" href={profile.github} target="_blank" rel="noopener noreferrer">GitHub ↗</a></Magnetic>
             <Magnetic><a className="btn btn--ghost btn--sm" href={profile.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></Magnetic>
             <Magnetic><a className="btn btn--ghost btn--sm" href={profile.hexaweb} target="_blank" rel="noopener noreferrer">Hexaweb ↗</a></Magnetic>
-            <Magnetic><a className="btn btn--ghost btn--sm" href={profile.cv} download="Keerthivasan_CV.pdf">Résumé ↓</a></Magnetic>
           </div>
         </Reveal>
 
