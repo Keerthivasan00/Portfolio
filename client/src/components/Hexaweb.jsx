@@ -10,9 +10,9 @@ export default function Hexaweb() {
       <div className="hexa__head">
         <SplitHeading className="h2" text="Idea → design → code → deploy." />
         <Reveal delay={0.2}>
-          <p className="lead">A small freelancing team I lead. We build products that ship.</p>
+          <p className="lead">A small freelancing team that I lead. We build products that ship.</p>
           <a className="btn btn--sm hexa__link" href={profile.hexaweb} target="_blank" rel="noopener noreferrer" data-cursor="Visit">hexawebtechnologies.in ↗</a>
-          <div className="badges"><span className="badge badge--solid">Role · Team Lead</span><span className="badge"><i className="dot" /> Taking projects</span></div>
+          <div className="badges"><span className="badge badge--solid">Team Lead</span><span className="badge"><i className="dot" /> Taking projects</span></div>
         </Reveal>
       </div>
 

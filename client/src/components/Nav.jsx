@@ -1,7 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { motion, useScroll, useSpring, AnimatePresence } from 'framer-motion';
-import { Magnetic, ease } from './ui';
-import { profile } from '../data/content';
+import { ease } from './ui';
 
 const links = [
   ['about', 'About'],
@@ -42,9 +41,6 @@ export default function Nav() {
             </a>
           ))}
         </nav>
-        <Magnetic strength={0.25}>
-          <a className="btn btn--sm nav__cta" href={profile.cv} download="Keerthivasan_CV.pdf">Résumé ↓</a>
-        </Magnetic>
         <button className={`nav__burger ${open ? 'is-open' : ''}`} onClick={() => setOpen(!open)} aria-label="Menu"><i /><i /></button>
       </motion.header>
 
