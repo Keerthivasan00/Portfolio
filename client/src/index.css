@@ -168,7 +168,7 @@ main, .footer, .nav { position: relative; z-index: 2; }
 .term__bar { display: flex; align-items: center; gap: 7px; padding: 11px 14px; border-bottom: 1px solid var(--line); }
 .term__bar i { width: 9px; height: 9px; border-radius: 50%; background: var(--fg-faint); }
 .term__bar span { margin-left: auto; color: var(--fg-faint); font-size: 0.65rem; }
-.term__body { padding: 16px; text-transform: none; font-size: 0.74rem; line-height: 1.8; min-height: 170px; color: var(--fg-dim); letter-spacing: 0; }
+.term__body { padding: 16px; text-transform: none; font-size: 0.74rem; line-height: 1.8; height: 262px; overflow: hidden; color: var(--fg-dim); letter-spacing: 0; }
 .term__body b { color: var(--fg); margin-right: 4px; }
 .term__out { color: var(--fg); padding-left: 2px; margin-bottom: 4px; }
 .caret { display: inline-block; width: 7px; height: 1em; background: var(--fg); margin-left: 3px; vertical-align: -2px; animation: blink 1s steps(2) infinite; }
