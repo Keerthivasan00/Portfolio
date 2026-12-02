@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Reveal, SplitHeading, SectionLabel, ease } from './ui';
-import { services } from '../data/content';
+import { services, profile } from '../data/content';
 
 export default function Hexaweb() {
   return (
@@ -11,6 +11,7 @@ export default function Hexaweb() {
         <SplitHeading className="h2" text="Idea → design → code → deploy." />
         <Reveal delay={0.2}>
           <p className="lead">A small freelancing team I lead. We build products that ship.</p>
+          <a className="btn btn--sm hexa__link" href={profile.hexaweb} target="_blank" rel="noopener noreferrer" data-cursor="Visit">hexawebtechnologies.in ↗</a>
           <div className="badges"><span className="badge badge--solid">Role · Team Lead</span><span className="badge"><i className="dot" /> Taking projects</span></div>
         </Reveal>
       </div>

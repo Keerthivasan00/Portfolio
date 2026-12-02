@@ -82,18 +82,17 @@ export default function Hero({ ready }) {
     <section className="hero" id="top">
       <motion.div className="hero__inner" style={{ y: lift, opacity: fade }}>
         <motion.p className="hero__eyebrow mono" initial={{ opacity: 0 }} animate={ready ? { opacity: 1 } : {}} transition={{ delay: 0.3 }}>
-          <i className="dot" /> Available for freelance
+          <i className="dot" /> Available for freelance · Team Lead @ Hexaweb
         </motion.p>
 
         <h1 className="hero__title" aria-label={profile.name}>
-          {line('Keerthivasan', 0.1, { x: x1, y: y1, display: 'inline-block' })}
-          {line('K. developer', 0.25, { x: x2, display: 'inline-block' })}
+          {line('Keerthivasan K', 0.1, { x: x1, y: y1, display: 'inline-block' })}
+          <span className="hero__role"><RoleSwap /></span>
         </h1>
 
         <div className="hero__row">
           <div className="hero__left">
           <motion.p className="hero__lead" initial={{ opacity: 0, y: 20 }} animate={ready ? { opacity: 1, y: 0 } : {}} transition={{ delay: 0.8, duration: 1, ease }}>
-            <RoleSwap />
             {profile.tagline}
           </motion.p>
           <motion.div className="hero__cta" initial={{ opacity: 0, y: 20 }} animate={ready ? { opacity: 1, y: 0 } : {}} transition={{ delay: 1, duration: 1, ease }}>

@@ -2,7 +2,7 @@ import React, { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import photo from '../assets/photo.jpeg';
 import { Reveal, SplitHeading, SectionLabel, Counter } from './ui';
-import { stats } from '../data/content';
+import { stats, profile } from '../data/content';
 
 export default function About() {
   const ref = useRef(null);
@@ -24,7 +24,7 @@ export default function About() {
         <div className="about__copy">
           <SplitHeading className="h2" text="Logic first. Pixels right after." />
           <Reveal delay={0.1}><p className="lead">I'm a full stack developer who loves the part of software people never see — clean APIs, solid data models and code that stays readable a year later.</p></Reveal>
-          <Reveal delay={0.2}><p>I work across Java &amp; Spring Boot and the MERN / NestJS ecosystem, and I care just as much about the interface: tidy, responsive, and a little bit delightful. Today I lead <b>Hexaweb Technologies</b>, a small freelancing team that takes products from idea to design to code to deploy.</p></Reveal>
+          <Reveal delay={0.2}><p>I work across Java &amp; Spring Boot and the MERN / NestJS ecosystem, and I care just as much about the interface: tidy, responsive, and a little bit delightful. Today I lead <b><a className="ulink" href={profile.hexaweb} target="_blank" rel="noopener noreferrer">Hexaweb Technologies</a></b>, a small freelancing team that takes products from idea to design to code to deploy.</p></Reveal>
           <Reveal delay={0.3}><p>Right now I'm going deep on <b>DevOps</b> — Docker, Kubernetes, CI/CD and AWS — so the things I build also ship and scale reliably.</p></Reveal>
           <div className="stats">
             {stats.map((s, i) => (

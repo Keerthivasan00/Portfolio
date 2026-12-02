@@ -6,6 +6,7 @@ export const profile = {
   github: 'https://github.com/Keerthivasan00',
   linkedin: 'https://linkedin.com/in/keerthivasan.k',
   cv: '/keerthivasan_cv.pdf',
+  hexaweb: 'https://hexawebtechnologies.in',
 };
 
 export const roles = [
