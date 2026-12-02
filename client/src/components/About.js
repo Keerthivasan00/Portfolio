@@ -1,6 +1,6 @@
 import React, { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
-import photo from '../assets/photo.jpg';
+import photo from '../assets/photo.jpeg';
 import { Reveal, SplitHeading, SectionLabel, Counter } from './ui';
 import { stats } from '../data/content';
 
