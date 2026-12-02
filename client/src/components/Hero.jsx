@@ -81,7 +81,7 @@ export default function Hero({ ready }) {
     <section className="hero" id="top">
       <motion.div className="hero__inner" style={{ y: lift, opacity: fade }}>
         <motion.p className="hero__eyebrow mono" initial={{ opacity: 0 }} animate={ready ? { opacity: 1 } : {}} transition={{ delay: 0.3 }}>
-          <i className="dot" /> Junior Developer @ Sparkout Tech Solutions · Freelance via Hexaweb
+          <i className="dot" /> Junior Software Developer @ Sparkout Tech Solutions
         </motion.p>
 
         <h1 className="hero__title" aria-label={profile.name}>
