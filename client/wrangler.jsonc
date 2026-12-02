@@ -2,7 +2,7 @@
   "name": "keerthivasan",
   "compatibility_date": "2026-12-01",
   "assets": {
-    "directory": "./build",
+    "directory": "./dist",
     "not_found_handling": "single-page-application"
   }
 }
