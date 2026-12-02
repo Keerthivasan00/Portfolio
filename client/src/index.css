@@ -147,13 +147,13 @@ main, .footer, .nav { position: relative; z-index: 2; }
 .hero { min-height: 100vh; min-height: 100svh; position: relative; display: flex; flex-direction: column; justify-content: flex-end; padding: 110px var(--pad) 56px; max-width: 1500px; margin: 0 auto; }
 .hero__eyebrow { color: var(--fg-dim); margin-bottom: 28px; }
 /* hero title */
-.hero__title { font: 500 clamp(2.2rem, min(6.2vw, 11vh), 6rem)/1.02 var(--display); letter-spacing: -0.045em; }
+.hero__title { font: 500 clamp(2.4rem, min(8.4vw, 15vh), 8.5rem)/1.02 var(--display); letter-spacing: -0.045em; }
 .hero__mask { display: block; overflow: hidden; padding: 0.04em 0.05em 0.1em; margin: -0.04em -0.05em -0.1em; }
 .hero__row { display: grid; grid-template-columns: 1fr auto; align-items: start; gap: 40px; margin-top: 28px; }
 .hero__left { display: flex; flex-direction: column; gap: 30px; }
 .hero__lead { max-width: 480px; font-size: clamp(1.05rem, 1.5vw, 1.35rem); color: var(--fg-dim); line-height: 1.5; }
 .hero__role { display: block; margin-top: 6px; }
-.roleswap { display: block; height: 1.25em; overflow: hidden; font-size: clamp(1.5rem, min(3.8vw, 7vh), 3.6rem); }
+.roleswap { display: block; height: 1.25em; overflow: hidden; font-size: clamp(1.1rem, min(2.8vw, 5.5vh), 2.6rem); }
 .roleswap em { display: block; font: italic 400 1em/1.25 var(--serif); letter-spacing: -0.02em; color: var(--fg-dim); }
 .hero__cta { display: flex; gap: 14px; flex-wrap: wrap; }
 .hero__scroll { position: absolute; left: var(--pad); bottom: 22px; display: flex; align-items: center; gap: 12px; color: var(--fg-faint); font-size: 0.68rem; }
@@ -313,7 +313,7 @@ main, .footer, .nav { position: relative; z-index: 2; }
   .skillcard, .skillcard:nth-child(n), .levels { grid-column: auto !important; }
   .hero { padding-top: 110px; }
   .hero__scroll { display: none; }
-  .hero__title { font-size: clamp(2rem, 9.5vw, 4rem); }
+  .hero__title { font-size: clamp(2.3rem, 11vw, 5rem); }
 }
 @media (max-width: 560px) {
   .services { grid-template-columns: 1fr; }
