@@ -69,7 +69,6 @@ export default function Hero({ ready }) {
     return () => window.removeEventListener('mousemove', m);
   }, [mx, my]);
   const x1 = useTransform(mx, [-0.5, 0.5], [18, -18]);
-  const x2 = useTransform(mx, [-0.5, 0.5], [-26, 26]);
   const y1 = useTransform(my, [-0.5, 0.5], [10, -10]);
 
   const line = (txt, d, style) => (
